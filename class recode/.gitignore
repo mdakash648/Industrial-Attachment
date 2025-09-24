@@ -1,0 +1,60 @@
+# Ignore large media files and common junk in this folder
+
+# Video
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+
+# Audio
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.m4a
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/project files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+out/
+
+# Node dependencies
+node_modules/
+
+# Python cache/virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env/
+.venv/
+venv/

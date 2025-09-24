@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        table, tr, td{
+            border-collapse: collapse;
+            /* border: 1px solid black; */
+            text-align: center;
+        }
+        table{
+            width: 100%;
+            background-color: antiquewhite;
+        }
+        .container{
+            margin-top: 10px;
+            padding: 500px;
+        }
+        .space{
+            width: 10%;
+        }
+        .logo{
+            width: 10%;
+        }
+        .loig_space{
+            width: 38%;
+        }
+        .menu{
+            width: 30%;
+            padding: 10px;
+        }
+        .menu tr > td > a{
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+        }
+        .menu tr > td > a:hover{
+            color: blue;
+        }
+        .logo{
+            text-align: center;
+        }
+        .logo img{
+            max-width: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <table class="container">
+            <tr>
+                <td class="space"></td>
+                <td class="logo"><img src="./logo.png" alt="logo"></td>
+                <td class="loig_space"></td>
+                <td class="menu">
+                    <table>
+                        <tr>
+                            <td><a href="#">Home</a></td>
+                            <td><a href="#">About</a></td>
+                            <td><a href="#">Blog</a></td>
+                            <td><a href="#">Contact</a></td>
+                            
+                        </tr>
+                    </table>
+                </td>
+                <td class="space"></td>
+            </tr>
+        </table>
+    </header>
+</body>
+</html>
