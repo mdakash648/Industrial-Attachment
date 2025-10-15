@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+#one, .two{
+    background-color: rebeccapurple;
+    color: white;
+}
+
+
+
+.three{
+    width: 500px;
+    height: 700px;
+    border-top: 10px dashed rebeccapurple;
+    border-bottom: 10px dashed red;
+    background: url("../images/bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.three p{
+    color: red;
+}
+.three .four{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+}
+
+.four.extra{
+    background-color: violet;
+}
+
+.five{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 50px;
+}
+
+.title{
+    font-size: 100px;
+    font-weight: 700;
+}
+.title span{
+    color: red;
+}

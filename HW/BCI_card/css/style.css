@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+.container .qualified_teachers {
+  margin-top: 100px;
+}
+.container .qualified_teachers > h2 {
+  text-align: center;
+  text-transform: uppercase;
+}
+.container .qualified_teachers > h2 > span {
+  color: #009C45;
+}
+.container .qualified_teachers > h3 {
+  text-align: center;
+  margin-top: 5px;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container .qualified_teachers > h3::after {
+  content: "";
+  width: 10%;
+  height: 3px;
+  margin-top: 5px;
+  border-radius: 5%;
+  background-color: #009C45;
+}
+.container .card_box {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+.container .card_box .card {
+  margin: 0 2px;
+  background-color: #08c25c;
+  position: relative;
+  border: 2px solid #08c25c;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+}
+.container .card_box .card img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.container .card_box .card .contact_box {
+  position: absolute;
+  right: 0;
+  top: -100%;
+  background-color: #08c25c;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  border-end-start-radius: 10px;
+  transition: all 0.3s ease;
+}
+.container .card_box .card .contact_box a {
+  text-decoration: none;
+  margin: 10px 0;
+}
+.container .card_box .card .contact_box a i {
+  font-size: 12px;
+  color: white;
+  transition: 0.3s;
+}
+.container .card_box .card .contact_box a:hover i {
+  color: black;
+}
+.container .card_box .card .details_box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  position: absolute;
+  bottom: -17%;
+  left: 0;
+  background-color: #08c25c;
+  width: 100%;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.container .card_box .card .details_box h2 {
+  text-align: center;
+}
+.container .card_box .card .details_box h3 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  font-weight: 400;
+}
+.container .card_box .card .details_box h3::after {
+  content: "";
+  width: 30px;
+  height: 5px;
+  border-radius: 5px;
+  background-color: white;
+  margin-top: 20px;
+}
+.container .card_box .card .details_box a {
+  margin-top: 18px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: white;
+  background-color: #009C45;
+  border-radius: 5px;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+.container .card_box .card .details_box a:hover {
+  color: black;
+}
+.container .card_box .card:hover .contact_box {
+  top: 0;
+}
+.container .card_box .card:hover .details_box {
+  bottom: 0;
+}/*# sourceMappingURL=style.css.map */

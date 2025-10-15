@@ -1,0 +1,100 @@
+
+/* ======== Common CSS Start ========= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul,ol, dl{
+    list-style-type: none;
+}
+h1, h2, h3, h4,h5,h6,p{
+    line-height: 0.8;
+}
+.container{
+    width: 1170px;
+    margin: 0 auto;
+    
+}
+/* ======= Common CSS end ======= */
+.nav_wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    
+}
+.logo img{
+    width: 130px;
+}
+.menu{
+    
+}
+.menu > ul{
+    display: flex;
+    gap: 45px;
+    justify-content: center;
+}
+.menu .nav_item{
+    position: relative;
+}
+.menu .nav_item a{
+    color:  black;
+}
+.nav_btn button{
+    padding: 8px 30px;
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    border: 0;
+    cursor: pointer;
+    transition: all linear 0.3s;
+    border: 1px solid black;
+}
+.nav_btn button:hover{
+    background-color: transparent;
+    color: black;
+}
+.dropdown{
+    background-color: aquamarine;
+    position: absolute;
+    width: 140px;
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    bottom: -18px;
+    transform: translateY(100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all linear 0.3s;
+}
+.menu .nav_item:hover .dropdown{
+    opacity: 1;
+    visibility: visible;
+    bottom: -8px;
+}
+
+/* ============ Banner Start Here====== */
+#banner{
+    padding: 150px 0;
+}
+.banner_wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner_image{
+    width: 46%;
+    height: 350px;
+    background-color: gray;
+}
+.banner_content{
+    width: 46%;
+
+}

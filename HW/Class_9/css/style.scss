@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+  position: absolute;
+  width: 100px;
+  aspect-ratio: 1 / 1;
+  background-color: red;
+  animation: test 6s linear infinite;
+}
+.box2{
+  position: absolute;
+  width: 20px;
+  aspect-ratio: 1 / 1;
+  background-color: aqua;
+  animation: test2 6s linear infinite;
+}
+
+@keyframes test {
+  0% {
+    top: 0;
+    left: 0;
+  }
+  25% {
+    top: 0;
+    left: calc(100% - 100px); /* move to right */
+  }
+  50% {
+    top: calc(100% - 100px); /* move to bottom-right */
+    left: calc(100% - 100px);
+  }
+  75% {
+    top: calc(100% - 100px); /* move to bottom-left */
+    left: 0;
+  }
+  100% {
+    top: 0;
+    left: 0; /* back to start */
+  }
+}
+@keyframes test2 {
+  0% {
+    top: 0;
+    left: 0;
+  }
+  25% {
+    top: 0;
+    left: calc(100% - 20px); /* move to right */
+  }
+  50% {
+    top: calc(100% - 20px); /* move to bottom-right */
+    left: calc(100% - 20px);
+  }
+  75% {
+    top: calc(100% - 20px); /* move to bottom-left */
+    left: 0;
+  }
+  100% {
+    top: 0;
+    left: 0; /* back to start */
+  }
+}

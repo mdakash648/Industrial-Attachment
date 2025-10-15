@@ -1,0 +1,202 @@
+/* ======== Common CSS Start ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+ul, ol, dl {
+  list-style-type: none;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  line-height: 0.8;
+  text-transform: capitalize;
+}
+
+.container {
+  width: 1320px;
+  margin: 0 auto;
+}
+
+/* ======= Common CSS end ======= */
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+/* ======= Navication bar start ======= */
+.nav_wrap {
+  width: 1320px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+.nav .nav_logo {
+  width: 232px;
+}
+.nav .nav_logo img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.nav .nav_items {
+  max-width: 60%;
+}
+.nav .nav_items > ul {
+  display: flex;
+  -moz-column-gap: 50px;
+       column-gap: 50px;
+}
+.nav .nav_items > ul > li {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  text-transform: capitalize;
+  cursor: pointer;
+  position: relative;
+}
+.nav .nav_items > ul > li a {
+  transition: all 0.3s;
+  color: #ffffff;
+}
+.nav .nav_items > ul > li i {
+  color: #ffffff;
+  transition: all 0.3s linear;
+}
+.nav .nav_items > ul > li:hover {
+  color: #FF9600;
+}
+.nav .nav_items > ul > li:hover > a {
+  color: #FF9600;
+}
+.nav .nav_items > ul > li:hover > i {
+  transform: rotate(180deg);
+}
+.nav .nav_items > ul > li .sub_nav_items {
+  position: absolute;
+  bottom: -20px;
+  transform: translateY(100%);
+  width: 200%;
+  padding: 15px;
+  transition: 0.3s;
+  opacity: 0;
+  visibility: hidden;
+  border-radius: 5px;
+}
+.nav .nav_items > ul > li .sub_nav_items > li {
+  margin: 5px;
+}
+.nav .nav_items > ul > li .sub_nav_items > li::before {
+  font-family: "Font Awesome 7 Free";
+  font-weight: 900;
+  content: "\f0da";
+  position: absolute;
+  left: 0;
+  transition: all 0.3s;
+  color: #ffffff;
+  font-size: 18px;
+}
+.nav .nav_items > ul > li .sub_nav_items > li:hover::before {
+  left: 5px;
+}
+.nav .nav_items > ul > li:hover .sub_nav_items {
+  bottom: -5px;
+  opacity: 1;
+  visibility: visible;
+}
+.nav .get_started {
+  background-color: #FF9600;
+  padding: 18px 40px;
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+.nav .get_started a {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+.nav .get_started a i {
+  font-size: 15px;
+  position: relative;
+  left: 0px;
+  transition: all 0.2s;
+}
+.nav .get_started:hover {
+  background-color: #ffffff;
+}
+.nav .get_started:hover a {
+  color: #000000;
+}
+.nav .get_started:hover i {
+  left: 5px;
+}
+
+/* ======= Navication bar End ======= */
+/* ======= Banner Start ======= */
+#banner {
+  background-image: url("../image/banner_bottom.png"), url("../image/banner.jpg");
+  background-position: bottom, center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: 100%, cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#banner .banner_items {
+  color: white;
+}
+#banner .banner_items .banner_title {
+  text-align: center;
+  font-size: 72px;
+  line-height: 1.3;
+}
+#banner .banner_items .btn_box {
+  display: flex;
+  -moz-column-gap: 20px;
+       column-gap: 20px;
+  justify-content: center;
+  margin-top: 55px;
+  width: 100%;
+}
+#banner .banner_items .btn_box .banner_btn {
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  align-items: center;
+  color: #ffffff;
+  padding: 18px;
+  width: 200px;
+  background-color: #FF9600;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+#banner .banner_items .btn_box .banner_btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ======= Banner End ======= */
+.demo_text {
+  background-color: #000000;
+  color: white;
+}
+.demo_text h2 {
+  text-align: center;
+  padding: 20px 0;
+}/*# sourceMappingURL=style.css.map */

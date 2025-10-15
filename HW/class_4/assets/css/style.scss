@@ -1,0 +1,225 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@import url(../font/font.css);
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+ 
+}
+.card_header{
+    > h2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #3f6efc;
+        > span{
+            margin: 0 10px;
+            font-style: italic;
+            font-weight: 300;
+            font-size: 18px;
+            text-transform: uppercase;
+        }
+        &::after{
+            content: "";
+            height: 2px ;
+            width: 25px ;
+            background-color: #3f6efc;
+            transition: all linear 0.3s;
+        }
+        &::before{
+            content: "";
+            height: 2px;
+            width: 25px;
+            background-color: #3f6efc;
+            transition: all linear 0.3s;
+        }
+        &:hover::after{
+            width: 30px;
+        }
+        &:hover::before{
+            width: 30px;
+        }
+    }
+    > h3{
+        text-align: center;
+    }
+}
+
+.card_main{
+    font-family: 'Poppins';
+    margin: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    .card{
+        margin: 20px 5px;
+        width: 33%;
+        border-top-left-radius: 28px;
+        border-top-right-radius: 28px;
+        position: relative;
+        // background-color: red;
+        aspect-ratio: 221 / 267;
+        // overflow: hidden;
+        .img_box{
+            overflow: hidden;
+            img{
+                width: 100%;
+                // object-fit: cover;  
+                // opacity: 0.5;  
+            }
+        }
+        .overlay{
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: calc(100% - 6px);
+            width: 100%;
+            border-top-left-radius: 28px;
+            border-top-right-radius: 28px;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.63) 50%, rgba(17, 71, 232, 0.95) 100%);
+            // background-color: rgba(255, 0, 0, 0.199);
+            visibility: hidden;
+            transition: 0.3s ease;
+        }
+        .top_side_contant{
+            .circle{
+                position: absolute;
+                z-index: 1;
+                top: 20px;
+                left: 20px;
+                visibility: hidden;
+                .circle_big{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border: 10px solid hsla(26, 13%, 43%, 0.5);
+                    width: 100px;
+                    height: 100px;
+                    border-radius: 50%;
+                    transform: scale(0.8);
+                    opacity: 0;
+                    transition: 0.3s ease;
+                    .circle_small{
+                        border: 10px solid #3869DF;
+                        width: 70px;
+                        height: 70px;
+                        border-radius: 50%;
+                    }
+                }
+            }
+            .link{
+                position: absolute;
+                top: 20px;
+                right: 20px;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-color: white;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                color: black;
+                visibility: hidden;
+                transition: 0.3s;
+            }
+            .ribon_line{
+                position: absolute;
+                left: 0;
+                bottom: 165px;
+                height: 38px;
+                width: 284px;
+                background-color: white;
+                clip-path: polygon(0px 0, 101% 0%, 89% 97%, 14% 105%);
+                transform: rotate(45deg);
+                transform-origin: 0 0;
+                visibility: hidden;
+                opacity: 0;
+                transition: 0.3s;
+            }
+            .card_footer{
+                position: absolute;
+                top: 87%;
+                left: 50%;
+                transform: translate(-50%, 50px);
+                opacity: 0;
+                width: 80%;
+                background-color: white;
+                margin: auto;
+                border-top-left-radius: 50px;
+                border-top-right-radius: 50px;
+                padding: 10px;
+                overflow: hidden;
+                visibility: hidden;
+                transition: 0.3s;
+                > span{
+                    font-size: 16;
+                    color: #c5c5c5;
+                    font-weight: 600;
+                    margin-left: 75px;
+                }
+                > h2{
+                    font-size: 16px;
+                    font-weight: 500;
+                    text-transform: uppercase;
+                }
+                > p{
+                    margin-top: 10px;
+                    margin-bottom: 20px;
+                    font-size: 12px;
+                    color: #091b1f;
+                }
+                &::after{
+                    content: "";
+                    position: absolute;
+                    bottom: -20px;
+                    right: -20px;
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50%;
+                    background: #3F6EFC;
+                }
+                &::before{
+                    content: "";
+                    position: absolute;
+                    bottom: -20px;
+                    left: -20px;
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50%;
+                    background: #3F6EFC;
+                }
+            }
+        }
+        &:hover{
+            .overlay{
+                visibility: visible;
+            }
+            .circle{
+                visibility: visible;
+                .circle_big{
+                    opacity: 1;
+                    transform: scale(1);
+                }
+            }
+            .link{
+                visibility: visible;
+                transform: rotate(360deg);
+            }
+            .ribon_line{
+                visibility: visible;
+                opacity: 1;
+            }
+            .card_footer{
+                visibility: visible;
+                transform: translate(-50%, 0);
+                opacity: 1;
+            }
+        }
+    }
+}
